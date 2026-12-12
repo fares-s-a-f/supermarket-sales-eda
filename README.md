@@ -4,7 +4,7 @@ An exploratory data analysis and visualization project on the Supermarket Sales 
 
 ## Dataset
 
-Supermarket Sales from Kaggle. The copy used here is supermarket_sales.csv in this repository.
+Supermarket Sales from Kaggle
 
 ## What I did
 
@@ -23,8 +23,7 @@ Supermarket Sales from Kaggle. The copy used here is supermarket_sales.csv in th
 
 ## Files
 
-- the notebook with the full analysis
-- main.ipynb
+- main.ipynb: the full analysis notebook
 
 ## Tools
 
