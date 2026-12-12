@@ -24,7 +24,7 @@ Supermarket Sales from Kaggle. The copy used here is supermarket_sales.csv in th
 ## Files
 
 - the notebook with the full analysis
-- supermarket_sales.csv
+- main.ipynb
 
 ## Tools
 
